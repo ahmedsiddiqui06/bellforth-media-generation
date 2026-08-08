@@ -1,0 +1,37 @@
+# --- macOS ---
+.DS_Store
+
+# --- Python / backend ---
+bellforth-content-pipeline/.venv/
+bellforth-content-pipeline/__pycache__/
+**/__pycache__/
+*.pyc
+bellforth-content-pipeline/.pytest_cache/
+bellforth-content-pipeline/.env
+bellforth-content-pipeline/*.db
+bellforth-content-pipeline/output/
+*.egg-info/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/.vercel
+frontend/.env.local
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+*.pem
+
+# --- Editors ---
+.vscode/
+.idea/
+
+# --- Demo/reference images (see project notes) ---
+photos/
+.claude/settings.local.json

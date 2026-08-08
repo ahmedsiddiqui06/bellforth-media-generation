@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Bellforth brand theme -- shadcn/ui semantic tokens, tuned to the site's
+ * palette (deep navy #1C1C4E, rich purple #3B1E6D, pale lavender #F4F3F7).
+ * Values are plain "H S% L%" triplets (no color-function wrapper) because
+ * tailwind.config.ts consumes them as `hsl(var(--token))`.
+ *
+ * Only a light theme is defined -- the Bellforth site itself is light/
+ * corporate-modern with no dark mode, so there's nothing to theme here.
+ */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 25% 10%;
+
+    /* brand-purple -- every primary button/CTA uses this */
+    --primary: 262 57% 27%;
+    --primary-foreground: 0 0% 100%;
+
+    /* pale lavender surfaces */
+    --secondary: 255 20% 96%;
+    --secondary-foreground: 240 25% 15%;
+
+    --muted: 255 20% 96%;
+    --muted-foreground: 240 8% 45%;
+
+    --accent: 255 20% 96%;
+    --accent-foreground: 240 25% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 55% 32%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 255 15% 88%;
+    --input: 255 15% 88%;
+    --ring: 262 57% 27%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
